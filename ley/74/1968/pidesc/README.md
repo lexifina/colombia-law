@@ -1,0 +1,49 @@
+# Pacto Internacional de Derechos Económicos, Sociales y Culturales (Ley 74 de 1968)
+
+Texto aprobado por la Ley 74 de 1968 (diciembre 26), Diario Oficial No. 32.682 de 30 de diciembre de 1968; adoptado por la Asamblea General de las Naciones Unidas el 16 de diciembre de 1966. Bloque de constitucionalidad (Constitución, art. 93).
+
+- Fuente: <https://jurinfo.jep.gov.co/Normograma/Compilacion/docs/ley_0074_1968.htm> (sha256 `18a389fc36adf3f95d659f815ee362a5b22485d87e5901871cb68270eac4cc86`)
+- Unidades: preámbulo y 31 artículos
+
+| Parte / capítulo | Primer artículo |
+| --- | ---: |
+| PARTE I. | 1 |
+| PARTE II. | 2 |
+| PARTE III. | 6 |
+| PARTE IV. | 16 |
+| PARTE V. | 26 |
+
+| Disposición | Archivo |
+| --- | --- |
+| Preámbulo | [preambulo.md](preambulo.md) |
+| Art. 1 | [art-0001.md](art-0001.md) |
+| Art. 2 | [art-0002.md](art-0002.md) |
+| Art. 3 | [art-0003.md](art-0003.md) |
+| Art. 4 | [art-0004.md](art-0004.md) |
+| Art. 5 | [art-0005.md](art-0005.md) |
+| Art. 6 | [art-0006.md](art-0006.md) |
+| Art. 7 | [art-0007.md](art-0007.md) |
+| Art. 8 | [art-0008.md](art-0008.md) |
+| Art. 9 | [art-0009.md](art-0009.md) |
+| Art. 10 | [art-0010.md](art-0010.md) |
+| Art. 11 | [art-0011.md](art-0011.md) |
+| Art. 12 | [art-0012.md](art-0012.md) |
+| Art. 13 | [art-0013.md](art-0013.md) |
+| Art. 14 | [art-0014.md](art-0014.md) |
+| Art. 15 | [art-0015.md](art-0015.md) |
+| Art. 16 | [art-0016.md](art-0016.md) |
+| Art. 17 | [art-0017.md](art-0017.md) |
+| Art. 18 | [art-0018.md](art-0018.md) |
+| Art. 19 | [art-0019.md](art-0019.md) |
+| Art. 20 | [art-0020.md](art-0020.md) |
+| Art. 21 | [art-0021.md](art-0021.md) |
+| Art. 22 | [art-0022.md](art-0022.md) |
+| Art. 23 | [art-0023.md](art-0023.md) |
+| Art. 24 | [art-0024.md](art-0024.md) |
+| Art. 25 | [art-0025.md](art-0025.md) |
+| Art. 26 | [art-0026.md](art-0026.md) |
+| Art. 27 | [art-0027.md](art-0027.md) |
+| Art. 28 | [art-0028.md](art-0028.md) |
+| Art. 29 | [art-0029.md](art-0029.md) |
+| Art. 30 | [art-0030.md](art-0030.md) |
+| Art. 31 | [art-0031.md](art-0031.md) |
