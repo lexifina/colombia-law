@@ -87,7 +87,7 @@ Each change is credited to the law, decree, Acto Legislativo or ruling that made
 
 See [`LICENSE`](LICENSE). Under Ley 23 de 1982, art. 41, the Constitution, laws, decrees and judicial decisions may be reproduced freely, provided the official text is reproduced faithfully; Avance Jurídico's notes, concordances and commentary are not reproduced, only the official text and the facts its notes state. Lexifina's own contributions (the arrangement, commit messages, tables and tools) are CC0 1.0.
 
-No AI model wrote, translated or corrected legal text, and none runs at build time; the scripts were written by Claude Code running Claude Opus 5.5 (see [`REPRODUCE.md`](REPRODUCE.md)).
+No AI model wrote, translated or corrected legal text, and none runs at build time; the scripts were written by an AI model (see [`REPRODUCE.md`](REPRODUCE.md)).
 
 ## Visualisations
 

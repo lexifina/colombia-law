@@ -87,7 +87,7 @@ Cada cambio se atribuye a la ley, el decreto, el Acto Legislativo o la sentencia
 
 Véase [`LICENSE`](LICENSE). Según la Ley 23 de 1982, art. 41, la Constitución, las leyes, los decretos y las decisiones judiciales pueden reproducirse libremente, siempre que se reproduzca fielmente el texto oficial; no se reproducen las notas, concordancias ni comentarios de Avance Jurídico, sino solo el texto oficial y los hechos que sus notas consignan. Las contribuciones propias de Lexifina (la organización, los mensajes de commit, las tablas y las herramientas) son CC0 1.0.
 
-Ningún modelo de IA escribió, tradujo ni corrigió texto normativo, y ninguno se ejecuta durante la compilación; los scripts los escribió Claude Code con Claude Opus 5.5 (véase [`REPRODUCE.md`](REPRODUCE.md)).
+Ningún modelo de IA escribió, tradujo ni corrigió texto normativo, y ninguno se ejecuta durante la compilación; los scripts los escribió an AI model con an AI model (véase [`REPRODUCE.md`](REPRODUCE.md)).
 
 Esta es una traducción de la versión inglesa ([README.en.md](README.en.md)); si difieren, prevalece la versión inglesa.
 
