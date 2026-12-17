@@ -1,7 +1,7 @@
 {
 "layout": "<kind>/<year>/<number>",
 "since": "2026-11-10",
-"note": "Act folders before the layout move were named by the act id (slug); paths maps each id to its folder. Ids not placed by the rule keep their folder.",
+"note": "Act folders before the layout move were named by the act id (slug); paths maps each id to its folder. Ids not placed by the rule keep their folder. On 2026-12-17 the 18 acts the rule had left at the root moved: the codes to code/<id>/, the Leyes to ley/<year>/<number>/.",
 "paths": {
 "accesibilidad": "ley/2009/361",
 "acceso-tic-personas-ciegas": "ley/2013/1680",
@@ -2376,6 +2376,24 @@
 "voto-programatico": "ley/1994/131",
 "zidres": "ley/2016/1776",
 "zonas-de-frontera-1995": "act/1995/zonas-de-frontera",
-"zonas-francas": "ley/2005/1004"
+"zonas-francas": "ley/2005/1004",
+"accion-comunal-2002": "ley/2002/743",
+"atencion-integral-primera-infancia-2009": "ley/2009/1295",
+"codigo-contencioso-administrativo-1984": "code/codigo-contencioso-administrativo-1984",
+"codigo-de-procedimiento-civil-1970": "code/codigo-de-procedimiento-civil-1970",
+"codigo-disciplinario-unico": "code/codigo-disciplinario-unico",
+"codigo-disciplinario-unico-1995": "code/codigo-disciplinario-unico-1995",
+"codigo-nacional-de-policia-1970": "code/codigo-nacional-de-policia-1970",
+"codigo-procesal-del-trabajo-1948": "code/codigo-procesal-del-trabajo-1948",
+"competencias-y-recursos-1993": "ley/1993/60",
+"conciliacion-2001": "ley/2001/640",
+"establecimientos-de-comercio-1995": "ley/1995/232",
+"familias-en-accion": "ley/2012/1532",
+"ley-de-financiamiento-2018": "ley/2018/1943",
+"ley-de-la-juventud": "ley/1997/375",
+"nacionalidad-1993": "ley/1993/43",
+"reforma-del-procedimiento-civil-2003": "ley/2003/794",
+"reforma-del-procedimiento-laboral-2001": "ley/2001/712",
+"sistema-nacional-de-bomberos-1996": "ley/1996/322"
 }
 }

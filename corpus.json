@@ -15,7 +15,7 @@
  "record_note": "Publisher: Secretaría General del Senado (basedoc).",
  "in_force_trailer": "In-force",
  "citation": {
-  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "file": "(?:[a-z-]+/(?:[0-9]+/)?)?([^/]+)/art-0*([0-9]+)\\.md",
   "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
  }
 }
